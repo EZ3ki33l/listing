@@ -68,6 +68,4 @@ jobs:
           echo "$KNOWN_HOSTS" > ~/.ssh/known_hosts
           PORT="${DEPLOY_PORT:-22}"
           SSH="ssh -p $PORT -i ~/.ssh/deploy_key $DEPLOY_USER@$DEPLOY_HOST"
-          scp -P "$PORT" -i ~/.ssh/deploy_key docker-compose.yml "$DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_PATH/docker-compose.yml"
-          echo "$GHCR_TOKEN" | $SSH "docker login ghcr.io -u '$GITHUB_ACTOR' --password-stdin"
-          $SSH "cd '$DEPLOY_PATH' && docker compose pull && docker compose up -d --remove-orphans && docker image prune -f"
+                    echo "$GHCR_TOKEN" | $SSH deploiement
