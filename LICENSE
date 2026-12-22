@@ -1,27 +1,24 @@
-Copyright (c) 2026 EZ3ki33l. Tous droits réservés.
+Required Notice: Copyright (c) 2026 EZ3ki33l (https://github.com/EZ3ki33l)
 
-Ce code est publié uniquement pour être consulté sur GitHub.
+This project is licensed under the PolyForm Noncommercial License 1.0.0.
+Full terms: https://polyformproject.org/licenses/noncommercial/1.0.0
 
-Sans accord écrit préalable de l'auteur, il est interdit de le cloner, de le
-copier, de le modifier, de le redistribuer ou de l'utiliser, en tout ou en
-partie, dans un but commercial ou non.
+In short: you may use, copy, modify and share this project for any
+noncommercial purpose. Commercial use requires written permission from the
+author. If this summary and the license differ, the license prevails.
 
-Seuls restent possibles les usages que les conditions d'utilisation de GitHub
-accordent à ses utilisateurs. Les composants tiers gardent leur propre licence.
-En cas de contradiction avec un autre document de ce dépôt, le présent avis
-prévaut, sauf pour ces composants tiers.
+Not covered: third-party components (fonts, libraries, images), which keep their
+own license, as well as logos and visual identity.
+
+SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 
 ---
 
-Copyright (c) 2026 EZ3ki33l. All rights reserved.
+Ce projet est sous licence PolyForm Noncommercial 1.0.0 (lien ci-dessus).
 
-This code is published for viewing on GitHub only.
+En résumé : vous pouvez l'utiliser, le copier, le modifier et le partager dans
+un but non commercial. Toute utilisation commerciale demande l'accord écrit de
+l'auteur. En cas d'écart entre ce résumé et la licence, la licence prévaut.
 
-Without prior written permission from the author, you may not clone, copy,
-modify, redistribute or use it, in whole or in part, for commercial or
-non-commercial purposes.
-
-Only the uses granted to GitHub users by the GitHub Terms of Service remain
-allowed. Third-party components keep their own license. If another document in
-this repository conflicts with this notice, this notice prevails, except for
-those third-party components.
+Ne sont pas couverts : les composants tiers (polices, bibliothèques, images),
+qui gardent leur propre licence, ainsi que les logos et l'identité visuelle.
